@@ -1,0 +1,7 @@
+{
+  "ar": [
+    "weeklyBonus",
+    "lowBattery",
+    "chargeYourPhone"
+  ]
+}

@@ -1,0 +1,41 @@
+import 'package:delivery/core/helpers/audio_helper.dart';
+import 'package:delivery/core/helpers/vibration_helper.dart';
+import 'package:delivery/core/socket/socket_manager.dart';
+import 'package:delivery/features/drawer/my_account/screens/profile_screen.dart';
+import 'package:delivery/features/home/data/models/trip_model.dart';
+import 'package:delivery/features/home/view/widget/journeyBottomSheets/start_trip_bottom_sheet.dart';
+import 'package:delivery/features/home/view/widget/journeyBottomSheets/next_stop_bottom_sheet.dart';
+import 'package:delivery/features/home/view/widget/journeyBottomSheets/trip_request_bottom_sheet.dart';
+import 'package:delivery/features/home/view/widget/journeyBottomSheets/waiting_bottom_sheet.dart';
+import 'package:delivery/features/home/view/widget/journeyBottomSheets/user_info_card.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_svg/svg.dart';
+import 'package:go_router/go_router.dart';
+
+import 'package:delivery/core/utils/app_colors.dart';
+import 'package:delivery/core/utils/app_styles.dart';
+import 'package:delivery/core/utils/assets.dart';
+import 'package:delivery/features/home/view/widget/journeyBottomSheets/driver_status_bottom_sheet.dart';
+import 'package:delivery/features/home/view/widget/journeyBottomSheets/trip_assigned_sheet.dart';
+import '../../../../core/services/navigation_camera_controller.dart';
+import '../../cubit/map_state.dart';
+import '../../logic/cubit/navigation_cubit.dart';
+import '../widget/connectivity_switch.dart';
+import '../../../../l10n/app_localizations.dart';
+import 'package:google_maps_flutter/google_maps_flutter.dart';
+
+import '../../../../core/services/location_service.dart';
+import '../../../../core/helpers/hive_helper.dart';
+import '../../../../routes/app_routes.dart';
+import '../../data/repositories/directions_repo.dart';
+import '../../cubit/map_cubit.dart';
+import '../../logic/cubit/trip_state_cubit.dart';
+import '../../logic/cubit/driver_progress_cubit.dart';
+import 'home_controller.dart';
+import '../widget/navigation_map_view.dart';
+import '../../../../core/config/google_maps_config.dart';
+
+part 'home_screen_scaffold.dart';
+part 'home_screen_body.dart';
